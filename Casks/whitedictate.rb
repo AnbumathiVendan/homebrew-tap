@@ -8,7 +8,7 @@ cask "whitedictate" do
   homepage "https://anbumathivendan.github.io/WhiteDictate/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "WhiteDictate.app"
 
