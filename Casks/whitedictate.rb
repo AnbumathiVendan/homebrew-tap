@@ -13,7 +13,7 @@ cask "whitedictate" do
   app "WhiteDictate.app"
 
   caveats <<~EOS
-    WhiteDictate is ad-hoc signed. If you installed without --no-quarantine, run:
+    WhiteDictate is ad-hoc signed. On first launch, right-click the app and choose Open, or run:
       xattr -cr /Applications/WhiteDictate.app
   EOS
 end
