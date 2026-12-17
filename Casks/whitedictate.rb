@@ -1,6 +1,6 @@
 cask "whitedictate" do
-  version "2.1.1"
-  sha256 "f9eb85582f9a0458ddff42790ec8798762cc107944a2b72c60e72ffca45d402c"
+  version "2.2.0"
+  sha256 "fc98f0d082831afc81c76e502d3314fe98887aa2e462a74af75e1b8217d7bbaf"
 
   url "https://github.com/AnbumathiVendan/WhiteDictate/releases/download/v#{version}/WhiteDictate-#{version}-macOS-arm64.dmg"
   name "WhiteDictate"
